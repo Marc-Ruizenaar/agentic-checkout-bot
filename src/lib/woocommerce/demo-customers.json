@@ -1,0 +1,27 @@
+[
+  {
+    "id": 501,
+    "phone": "31612345678",
+    "email": "demo@example.com",
+    "first_name": "Demo",
+    "last_name": "Buyer",
+    "billing": {
+      "first_name": "Demo",
+      "last_name": "Buyer",
+      "address_1": "Workshop Lane 12",
+      "city": "Amsterdam",
+      "postcode": "1012AB",
+      "country": "NL",
+      "email": "demo@example.com",
+      "phone": "+31 6 12345678"
+    },
+    "shipping": {
+      "first_name": "Demo",
+      "last_name": "Buyer",
+      "address_1": "Workshop Lane 12",
+      "city": "Amsterdam",
+      "postcode": "1012AB",
+      "country": "NL"
+    }
+  }
+]

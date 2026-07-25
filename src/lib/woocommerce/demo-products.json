@@ -1,0 +1,42 @@
+[
+  {
+    "id": 101,
+    "name": "120-grit Sandpaper Sheet (10 pack)",
+    "sku": "SAND-120",
+    "price": "4.95",
+    "stock_status": "instock",
+    "images": [{ "src": "https://i.picsum.photos/seed/sandpaper120/400/400.jpg" }]
+  },
+  {
+    "id": 102,
+    "name": "Titebond III Ultimate Wood Glue 473ml",
+    "sku": "GLUE-TB3",
+    "price": "12.50",
+    "stock_status": "instock",
+    "images": [{ "src": "https://i.picsum.photos/seed/woodglue/400/400.jpg" }]
+  },
+  {
+    "id": 103,
+    "name": "80-grit Sandpaper Roll 5m",
+    "sku": "SAND-80",
+    "price": "8.99",
+    "stock_status": "instock",
+    "images": [{ "src": "https://i.picsum.photos/seed/sandpaper80/400/400.jpg" }]
+  },
+  {
+    "id": 104,
+    "name": "Wood Filler 250ml",
+    "sku": "FILL-250",
+    "price": "6.25",
+    "stock_status": "instock",
+    "images": [{ "src": "https://i.picsum.photos/seed/woodfiller/400/400.jpg" }]
+  },
+  {
+    "id": 105,
+    "name": "Clamps Set 4-piece",
+    "sku": "CLAMP-4",
+    "price": "24.00",
+    "stock_status": "instock",
+    "images": [{ "src": "https://i.picsum.photos/seed/clamps/400/400.jpg" }]
+  }
+]

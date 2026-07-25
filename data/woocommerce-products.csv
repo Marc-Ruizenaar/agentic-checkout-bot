@@ -1,0 +1,6 @@
+Type,SKU,Name,Published,Is featured?,Visibility in catalog,Short description,Description,Tax status,In stock?,Stock,Regular price,Categories,Allow customer reviews?
+simple,SAND-120,"120-grit Sandpaper Sheet (10 pack)",1,0,visible,"10-pack abrasive sheets, 120 grit","Fine sanding sheets for wood and metal prep. 120 grit, pack of 10.",taxable,1,100,4.95,"Workshop Supplies",1
+simple,GLUE-TB3,"Titebond III Ultimate Wood Glue 473ml",1,0,visible,"Waterproof wood glue, 473ml bottle","Professional PVA wood glue. Waterproof formula, 473ml.",taxable,1,50,12.50,"Workshop Supplies",1
+simple,SAND-80,"80-grit Sandpaper Roll 5m",1,0,visible,"5 metre roll, 80 grit coarse sandpaper","Coarse sandpaper roll for rapid material removal. 80 grit, 5m.",taxable,1,75,8.99,"Workshop Supplies",1
+simple,FILL-250,"Wood Filler 250ml",1,0,visible,"Ready-to-use wood filler, 250ml tub","Fill cracks and holes in wood before sanding and finishing. 250ml.",taxable,1,60,6.25,"Workshop Supplies",1
+simple,CLAMP-4,"Clamps Set 4-piece",1,0,visible,"Set of 4 bar clamps for woodworking","Four assorted bar clamps for gluing and assembly work.",taxable,1,30,24.00,"Workshop Supplies",1
